@@ -19,8 +19,8 @@ Some details for the competition were as follows:
 
 The complete software stack can be broadly categorized into the following modules, each subsequently explained in further detail:
 
-- Detection
-- Location Estimation
+- [Detection](https://github.com/tanaysaha/inter_iit_uav_fleet/wiki/Detection)
+- [Location Estimation](https://github.com/tanaysaha/inter_iit_uav_fleet/wiki/Location-Estimation)
 - Planner
 - Router
 - Map Generation
