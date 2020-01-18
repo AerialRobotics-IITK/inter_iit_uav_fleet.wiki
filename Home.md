@@ -23,4 +23,4 @@ The complete software stack can be broadly categorized into the following module
 - [Location Estimation](https://github.com/tanaysaha/inter_iit_uav_fleet/wiki/Location-Estimation)
 - Planner
 - Router
-- Map Generation
+- [Map Generation](https://github.com/tanaysaha/inter_iit_uav_fleet/wiki/Map-Generation-and-Display)
