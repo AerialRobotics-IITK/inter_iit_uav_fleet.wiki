@@ -2,7 +2,7 @@ _Under Construction!_
 
 # inter_iit_uav_fleet
 
-This repository contains the codes used to solve the [DRDO SASE's UAV Fleet Challenge](https://gofile.io/?c=FMdeF9), a high prep event held in the Inter-IIT Techmeet 8.0.
+This repository contains the codes used to solve the [DRDO SASE's UAV Fleet Challenge](https://drive.google.com/file/d/1VNyJRswJgYDBbObEnLkNYHF9E-1D8J5L/view?usp=sharing), a high prep event held in the Inter-IIT Techmeet 8.0.
 
 ## Problem Statement
 
